@@ -1,37 +1,60 @@
 # LearnSphere – Student Learning Website
 
-A responsive student learning hub built using HTML, CSS and JavaScript. This is a beginner-friendly front-end project created for the JIT ACM 15 Days Dev Challenge – Task 01.
+## About the Project
+LearnSphere is a beginner-friendly student learning website. It helps students explore different learning topics, find study resources and manage their daily study goals.
 
 ## Features
-- Responsive layout for desktop and mobile
-- Course cards with category filters
-- Search courses by name or description
+- Modern and responsive design
+- Course cards for different subjects
+- Search courses by name
+- Filter courses by category
 - Study resources section
-- Interactive daily study checklist with progress bar
-- Mobile navigation menu
-- Small toast notifications
+- Interactive daily study checklist
+- Daily progress tracking
+- Mobile-friendly navigation
 
 ## Technologies Used
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
+- HTML5 – Website structure
+- CSS3 – Styling and responsive design
+- JavaScript – Interactive features
 
-## How to Run
+## My Approach
+I created this website using HTML, CSS and JavaScript.
+
+1. HTML is used to create website sections.
+2. CSS is used to design the layout and make it responsive.
+3. JavaScript is used for course searching, category filtering and study progress tracking.
+
+## How to Run the Project
 1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the Live Server extension in VS Code.
+2. Open the project folder in VS Code.
+3. Open index.html in your browser.
+4. You can also use the Live Server extension.
+
+## Example
+Course Search:
+- Input: Python
+- Output: Python Programming course is displayed.
+
+Study Checklist:
+- Action: Mark a study goal as completed.
+- Output: Daily progress bar gets updated.
 
 ## Project Structure
-```text
 LearnSphere-Student-Learning-Website/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## Note
-The course paths and buttons are sample demo content. This project does not include a backend, user login, database, or real course enrollment.
+- index.html
+- style.css
+- script.js
+- README.md
 
 ## Author
-Add your name and GitHub profile link here.
+**Shrikant Sahare**
+
+GitHub: https://github.com/Shrikantsahare92
+
+Portfolio: https://shrikantsahare92.github.io/portfolio/
+
+LinkedIn: https://www.linkedin.com/in/shrikant-sahare
+
+## Note
+This is a beginner-friendly front-end demo project. Course content is sample content and real course enrollment is not available.
